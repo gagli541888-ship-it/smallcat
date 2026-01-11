@@ -690,6 +690,11 @@
             50% { opacity: 0.8; }
         }
     </style>
+    <!-- Vercel Web Analytics -->
+    <script>
+        window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+    </script>
+    <script defer src="/_vercel/insights/script.js"></script>
 </head>
 <body>
     <div class="game-container">
@@ -721,7 +726,7 @@
             
             <div class="score-board">
                 分数: <span id="score">0</span>
-                <span class="high-score"> | 最高分: <span id="highScore">0</span></span>
+                <span class="high-score"> | 最���分: <span id="highScore">0</span></span>
             </div>
             
             <div class="start-screen" id="startScreen">
